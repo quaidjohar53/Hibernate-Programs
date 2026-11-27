@@ -1,5 +1,5 @@
 
-package com.rays.CRUD;
+package com.rays.crud;
 
 import java.util.List;
 

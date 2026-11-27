@@ -1,4 +1,4 @@
-package com.rays.CRUD;
+package com.rays.crud;
 
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
